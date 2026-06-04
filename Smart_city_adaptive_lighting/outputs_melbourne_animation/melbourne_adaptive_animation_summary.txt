@@ -1,0 +1,34 @@
+Súhrn animácie adaptívneho osvetlenia Melbourne
+
+Výstupné súbory:
+  Video:  C:\Users\volod\Desktop\bc\adaptivelight\outputs_melbourne_animation\melbourne_adaptive_animation_2025_07_01_1750_60min.mp4
+  Náhľad: C:\Users\volod\Desktop\bc\adaptivelight\outputs_melbourne_animation\melbourne_adaptive_animation_preview.png
+
+Simulovaný interval: 2025-07-01 17:50:00 až 2025-07-01 18:50:00
+Krok snímky: 5 s, snímková frekvencia videa: 12 fps, počet snímok: 721
+
+Poznámky k modelu:
+  - Animácia zobrazuje iba adaptívny LED scenár
+  - Chodec -> 1 lampa na 100 % jasu
+  - Vozidlo/cyklista/kolobežka -> profil lámp 25 % - 50 % - 100 % - 50 % - 25 %
+  - LED lampy sa nikdy úplne nevypnú; neaktívne lampy zostávajú na minime 48 W
+  - Animácia používa rovnaký MATLAB kontext ako main_melbourne_july
+  - Počty objektov sú rozdelené cez kĺzavé 1-hodinové okno
+  - 50 % objektov prejde celých 250 m, 50 % objektov prejde 125 m
+
+La Trobe St:
+  Energia vo video intervale: 1.299 kWh
+  Vygenerované objekty: 1492 spolu
+    Vozidlá: 705
+    Chodci: 560
+    Cyklisti: 226
+    Kolobežky: 1
+
+Drummond St:
+  Energia vo video intervale: 0.641 kWh
+  Vygenerované objekty: 88 spolu
+    Vozidlá: 74
+    Chodci: 14
+    Cyklisti: 0
+    Kolobežky: 0
+

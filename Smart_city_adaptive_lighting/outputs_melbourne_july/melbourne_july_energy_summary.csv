@@ -1,0 +1,3 @@
+StreetId,StreetName,RoadLength_m,LampSpacing_m,LampCount,ConventionalLampPower_W,LedLampPower_W,DimmedPower_W,ConventionalAvgNight_kWh,LedBaselineAvgNight_kWh,AdaptiveAvgNight_kWh,ConventionalJuly_kWh,LedBaselineJuly_kWh,AdaptiveJuly_kWh,SavingsVsConventional_pct,SavingsVsLedBaseline_pct,LedVsConventionalSavings_pct,BaselineAvgNight_kWh,BaselineJuly_kWh,Savings_pct
+la_trobe_busy,La Trobe St,250,25,10,250,135,48,32.9166666666667,17.775,15.0646538784274,1020.41666666667,551.025,467.00427023125,54.23396290098,15.2480794462593,46,17.775,551.025,15.2480794462593
+drummond_reading_local,Drummond St,250,25,10,150,135,48,19.75,17.775,7.68749626290322,612.25,551.025,238.31238415,61.0759682890976,56.7510758767751,10,17.775,551.025,56.7510758767751
